@@ -1,5 +1,7 @@
 # When do people repeat themselves to an AI chatbot?
 
+[![tests](https://github.com/ashkan-rouzafzay/ai-chat-repeats-analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/ashkan-rouzafzay/ai-chat-repeats-analysis/actions/workflows/tests.yml)
+
 If a user asks the same thing twice, has the chatbot lost the context? This project looks for that signal in **88,238 real conversations** and shows the results in a Streamlit dashboard for UX designers of chatbots.
 
 Individual project for the Master's Data-Driven Design at HU University of Applied Sciences Utrecht.
@@ -43,3 +45,10 @@ To run `analysis.ipynb` as well, download the first Parquet file of [WildChat](h
 ## Tools
 
 Python, pandas, Streamlit, Plotly, seaborn
+
+## Tests
+
+```bash
+pip install pytest
+pytest
+```
