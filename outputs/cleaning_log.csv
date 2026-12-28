@@ -1,0 +1,5 @@
+cleaning log
+Removed 2196 empty prompts · user pressed send with no text · nothing lost
+"Removed 376 redacted prompts · AI2 changed the text, so comparing it is unreliable · 376 prompts"
+Removed 749 template conversations · AutoGPT and copied prompts are not a person · 23 templates
+"Kept the 10 conversations with 50+ turns · real data, not errors · I report the median instead of the mean"
